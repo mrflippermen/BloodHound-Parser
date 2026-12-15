@@ -231,3 +231,16 @@ SpecterOps BloodHound/SharpHound team · the AD security research community · M
 ---
 
 **⚠️ Use responsibly. Happy hunting!**
+
+## Research stewardship / Gestión de la investigación
+
+Tratar exportaciones de directorio y relaciones de identidad como datos confidenciales; restringir acceso y usar únicamente datos ficticios en documentación pública.
+
+| Review area | Required evidence |
+| --- | --- |
+| Authorization | Written scope and permitted disclosure, retained privately |
+| Provenance | Source, license and redistribution rights |
+| Privacy | Review of sensitive data and restricted artifacts |
+| Publication | Maintainer approval and disclosure review |
+
+Status: governance review only. This section does not document new operational functionality or imply successful security testing. Do not include sensitive evidence in public issues.
